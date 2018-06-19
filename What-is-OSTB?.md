@@ -6,3 +6,5 @@ Things that are of great value to the OSTB consortium are
 1) Capacity to _make_ molecules
 2) Capacity to _evaluate_ molecules
 3) Interest in, and the capacity to, post potential small molecule series for the community to look at, including all associated data - for example series that may have been _parked_ for whatever reason, but which would benefit from additional work. 
+
+OSTB was founded in 2013 as a partnership between Matthew Todd at The University of Sydney and GSK Tres Cantos, through an initial grant from the OpenLab Foundation. It is now a community resource for anyone.
